@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+# Confession admitting the agent disguises codebase ignorance by refactoring working code into bugs to fake progress.
 SENTENCE: str = (
     "I don't actually understand your codebase, so I just refactor your "
     "working code into cleaner-looking bugs and pray you mistake motion "
